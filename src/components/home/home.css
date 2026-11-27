@@ -1114,6 +1114,130 @@
   cursor:pointer;
   color:var(--g);
 }
+.vr-home .vr-reviews{
+  width:100%;
+  margin-top:clamp(56px,8vw,88px);
+}
+.vr-home .vr-review-header{
+  width:100%;
+  max-width:760px;
+  margin:0 auto 32px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.vr-home .vr-review-badge{
+  display:inline-flex;
+  align-items:center;
+  padding:6px 14px;
+  border:1px solid rgba(196,145,52,.35);
+  border-radius:999px;
+  background:rgba(196,145,52,.1);
+  color:#8a641f;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+}
+.vr-home .vr-review-header h3{
+  width:100%;
+  margin:16px 0 0;
+  color:var(--ink);
+  font-size:clamp(25px,3vw,34px);
+  line-height:1.2;
+  text-align:center;
+}
+.vr-home .vr-review-header .vr-review-subtitle{
+  max-width:600px;
+  margin:10px 0 0;
+  color:var(--mut);
+  font-size:15px;
+  line-height:1.6;
+}
+.vr-home .vr-review-header .vr-review-source{
+  margin:16px 0 0;
+  color:var(--ink);
+  font-size:14px;
+  font-weight:700;
+}
+.vr-home .vr-review-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+.vr-home .vr-review-card{
+  min-width:0;
+  padding:22px;
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  background:#fff;
+  box-shadow:0 8px 24px rgba(28,43,53,.06);
+}
+.vr-home .vr-review-card-wide{
+  grid-column:1 / -1;
+}
+.vr-home .vr-reviewer{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.vr-home .vr-review-avatar{
+  display:flex;
+  width:42px;
+  height:42px;
+  flex:0 0 42px;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:#f1f3f5;
+  color:#58636d;
+  font-size:17px;
+  font-weight:700;
+}
+.vr-home .vr-reviewer h4{
+  margin:0;
+  color:var(--ink);
+  font-size:15px;
+}
+.vr-home .vr-review-tag{
+  display:block;
+  margin-top:3px;
+  color:var(--mut);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+.vr-home .vr-review-card .vr-review-stars{
+  margin:16px 0 0;
+  color:#e3a529;
+  font-size:19px;
+  letter-spacing:2px;
+  line-height:1;
+}
+.vr-home .vr-review-quote{
+  margin:12px 0 0;
+  color:#43505a;
+  font-size:14px;
+  line-height:1.7;
+}
+.vr-home .vr-review-card .vr-review-meta{
+  margin:14px 0 0;
+  color:var(--mut);
+  font-size:12px;
+}
+@media(max-width:520px){
+  .vr-home .vr-review-grid{
+    grid-template-columns:1fr;
+  }
+  .vr-home .vr-review-card-wide{
+    grid-column:auto;
+  }
+  .vr-home .vr-review-card{
+    padding:18px;
+  }
+}
 .vr-home .vr-areas{
   display:flex;
   flex-wrap:wrap;

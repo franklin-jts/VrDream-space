@@ -100,49 +100,47 @@ export default function Projects() {
           <button onClick={() => scroll(-1)} aria-label="Previous projects">←</button>
           <button onClick={() => scroll(1)} aria-label="Next projects">→</button>
         </div>
-        <section className="mt-16" aria-labelledby="reviews-heading">
-          <div className="text-center">
-            <span className="inline-flex rounded-full border border-brand/30 bg-brand/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-brand">
+        <section className="vr-reviews" aria-labelledby="reviews-heading">
+          <div className="vr-review-header">
+            <span className="vr-review-badge">
               Sample review layout
             </span>
-            <h3 id="reviews-heading" className="mt-3 text-2xl font-bold text-ink md:text-3xl">
+            <h3 id="reviews-heading">
               What our homeowners say
             </h3>
-            <p className="mt-2 text-sm text-gray-600">
+            <p className="vr-review-subtitle">
               Replace these sample cards with real Google reviews before publishing.
             </p>
-            <p className="mt-3 text-sm font-medium text-gray-700">Google Reviews</p>
+            <p className="vr-review-source">Google Reviews</p>
           </div>
 
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
+          <div className="vr-review-grid">
             {reviews.map((review, index) => (
               <article
-                className={`rounded-2xl border border-slate-100 bg-white p-5 shadow-sm ${
-                  index === 2 ? 'md:col-span-2' : ''
-                }`}
+                className={`vr-review-card ${index === 2 ? 'vr-review-card-wide' : ''}`}
                 key={review.name}
               >
-                <div className="flex items-center gap-3">
+                <div className="vr-reviewer">
                   <span
                     aria-hidden="true"
-                    className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-lg text-slate-500"
+                    className="vr-review-avatar"
                   >
                     {review.name.charAt(0)}
                   </span>
                   <div>
-                    <h4 className="font-semibold text-ink">{review.name}</h4>
-                    <span className="text-xs font-medium uppercase tracking-wide text-amber-700">
+                    <h4>{review.name}</h4>
+                    <span className="vr-review-tag">
                       Sample review
                     </span>
                   </div>
                 </div>
-                <p className="mt-3 text-lg leading-none text-amber-500" aria-label="Sample five-star rating">
+                <p className="vr-review-stars" aria-label="Sample five-star rating">
                   ★★★★★
                 </p>
-                <blockquote className="mt-3 text-sm leading-relaxed text-slate-700">
+                <blockquote className="vr-review-quote">
                   “{review.quote}”
                 </blockquote>
-                <p className="mt-3 text-sm text-slate-500">Google · {review.date}</p>
+                <p className="vr-review-meta">Google · {review.date}</p>
               </article>
             ))}
           </div>
